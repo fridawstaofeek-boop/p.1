@@ -1,0 +1,67 @@
+body{
+background: lightblue;
+text-align: center;
+display: flex;
+flex-direction: column;
+align-items: center;
+font-family:cursive;
+color: #ffff;
+}
+h1{
+text-shadow: 0px 0px 2px black;
+}
+h2, p{
+background: #EFB0c9;
+padding: 7px 20px ;
+border-radius: 3px;
+}
+#img-2{
+border-radius: 900%;
+width: 150px;
+height: 150px;
+border: 8px solid #EFB0c9;
+}
+#img-5{
+width: 420px;
+height: 400px;
+background-image: url(./images/pink-gift-cover.webp);
+background-size: cover;
+border: 6px solid #ffff;
+}
+#img-5:hover{
+background-image: url(./images/dear-veena.gif);
+background-repeat: no-repeat;
+}
+#img-6{
+width: 420px;
+height: 400px;
+background-image: url(./images/gift-box-background-1.jpg);
+background-size: cover;
+border: 6px solid #ffff;
+}
+#img-6:hover{
+background-image: url(./images/happy-birthday.gif);
+background-repeat: no-repeat;
+}
+#img-1{
+width: 420px;
+height: 400px;
+background-image: url(./images/pngtree-pink-pink-bow-wrapped-wrapped-gift-image_13201587.jpg);
+background-size: cover;
+border: 6px solid #ffff;
+}
+#img-1:hover{
+background-image: url(./images/mocha-and-milk-madebychie.gif);
+background-repeat: no-repeat;
+}
+#img-3{
+width: 420px;
+height: 400px;
+background-image: url(./images/5f71796ebaf4ee604fd3207b295d66ab.jpg);
+background-size: cover;
+border: 6px solid #ffff;
+}
+#img-3:hover{
+background-image: url(./images/love-you-sis-i-love-you-sis.gif);
+background-repeat: no-repeat;
+}
